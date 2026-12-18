@@ -45,26 +45,6 @@
       year    = {2026}
     }
 
-- title: "Auditing Multi-Agent LLM Reasoning Trees Outperforms Majority Vote and LLM-as-Judge"
-  image: emnlp.jpg
-  authors: ["Wei Yang*", "Shixuan Li*", "Gengshuo Liu", "Heng Ping", "Peiyu Zhang", "Paul Bogdan", "Jesse Thomason"]
-  venue: "Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)"
-  paper: https://aclanthology.org/2026.emnlp-main.2642/
-  code: https://github.com/weiyang930/AgentAuditor
-  bibtex: |
-    @inproceedings{yang-etal-2026-auditing,
-      title     = {Auditing Multi-Agent {LLM} Reasoning Trees Outperforms Majority Vote and {LLM}-as-Judge},
-      author    = {Yang, Wei and Li, Shixuan and Liu, Gengshuo and Ping, Heng and Zhang, Peiyu and Bogdan, Paul and Thomason, Jesse},
-      booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
-      month     = oct,
-      year      = {2026},
-      address   = {Budapest, Hungary},
-      publisher = {Association for Computational Linguistics},
-      url       = {https://aclanthology.org/2026.emnlp-main.2642/},
-      doi       = {10.18653/2026.emnlp-main.2642},
-      pages     = {60101--60118}
-    }
-
 - title: "Predicting Slip Transmission Pathways Using Graph Neural Networks"
   image: npj.jpg
   authors: ["Yuefeng Jin*", "Peiyu Zhang*", "Xiongye Xiao", "Ezra Mengiste", "Wenxi Li", "Amlan Das", "Katherine Shanks", "Matthew Kasemer", "Paul Bogdan", "Ashley Bucsek"]
@@ -77,6 +57,32 @@
       journal = {npj Computational Materials},
       year    = {2026},
       doi     = {10.1038/s41524-026-02218-3}
+    }
+
+- title: "ReM-MoA: Reasoning Memory Sustains Mixture-of-Agents Scaling"
+  image: remmoa.jpg
+  authors: ["Heng Ping", "Arijit Bhattacharjee", "Peiyu Zhang", "Shixuan Li", "Wei Yang", "Ali Jannesari", "Nesreen Ahmed", "Paul Bogdan"]
+  venue: "International Conference on Learning Representations (ICLR 2027)"
+  paper: https://arxiv.org/abs/2606.24437
+  bibtex: |
+    @inproceedings{ping2027remmoa,
+      title     = {ReM-MoA: Reasoning Memory Sustains Mixture-of-Agents Scaling},
+      author    = {Ping, Heng and Bhattacharjee, Arijit and Zhang, Peiyu and Li, Shixuan and Yang, Wei and Jannesari, Ali and Ahmed, Nesreen and Bogdan, Paul},
+      booktitle = {International Conference on Learning Representations (ICLR)},
+      year      = {2027}
+    }
+
+- title: "POET: Power-Oriented Evolutionary Tuning for LLM-Based RTL PPA Optimization"
+  image: poet.jpg
+  authors: ["Heng Ping", "Peiyu Zhang", "Zhenkun Wang", "Shixuan Li", "Anzhe Cheng", "Wei Yang", "Paul Bogdan", "Shahin Nazarian"]
+  venue: "Design, Automation and Test in Europe Conference (DATE 2027)"
+  paper: https://arxiv.org/abs/2603.19333
+  bibtex: |
+    @inproceedings{ping2027poet,
+      title     = {POET: Power-Oriented Evolutionary Tuning for LLM-Based RTL PPA Optimization},
+      author    = {Ping, Heng and Zhang, Peiyu and Wang, Zhenkun and Li, Shixuan and Cheng, Anzhe and Yang, Wei and Bogdan, Paul and Nazarian, Shahin},
+      booktitle = {Design, Automation and Test in Europe Conference (DATE)},
+      year      = {2027}
     }
 
 - title: "COEVO: Co-Evolutionary Framework for Joint Functional Correctness and PPA Optimization in LLM-Based RTL Generation"
@@ -108,6 +114,26 @@
       volume    = {8},
       pages     = {1277--1290},
       year      = {2026}
+    }
+
+- title: "Auditing Multi-Agent LLM Reasoning Trees Outperforms Majority Vote and LLM-as-Judge"
+  image: emnlp.jpg
+  authors: ["Wei Yang*", "Shixuan Li*", "Gengshuo Liu", "Heng Ping", "Peiyu Zhang", "Paul Bogdan", "Jesse Thomason"]
+  venue: "Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)"
+  paper: https://aclanthology.org/2026.emnlp-main.2642/
+  code: https://github.com/weiyang930/AgentAuditor
+  bibtex: |
+    @inproceedings{yang-etal-2026-auditing,
+      title     = {Auditing Multi-Agent {LLM} Reasoning Trees Outperforms Majority Vote and {LLM}-as-Judge},
+      author    = {Yang, Wei and Li, Shixuan and Liu, Gengshuo and Ping, Heng and Zhang, Peiyu and Bogdan, Paul and Thomason, Jesse},
+      booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+      month     = oct,
+      year      = {2026},
+      address   = {Budapest, Hungary},
+      publisher = {Association for Computational Linguistics},
+      url       = {https://aclanthology.org/2026.emnlp-main.2642/},
+      doi       = {10.18653/2026.emnlp-main.2642},
+      pages     = {60101--60118}
     }
 
 - title: "HDLCoRe: A Training-Free Framework for Mitigating Hallucinations in LLM-Generated HDL"

@@ -29,6 +29,8 @@ I am always open to potential collaborations, please feel free to reach out.
 ======
 ------
 
+- *2026.12*: &nbsp;🎉 One paper accepted to **ICLR 2027**!
+- *2026.11*: &nbsp;🎉 One paper accepted to **DATE 2027**!
 - *2026.10*: &nbsp;🎉 One paper accepted to **EMNLP 2026**!
 - *2026.07*: &nbsp;🎉 One paper accepted to **ICCAD 2026**!
 - *2026.07*: &nbsp;🎉 One paper published in **npj Computational Materials**!
